@@ -70,6 +70,8 @@ theme:
 # Navigation structure
 nav:
   - Home: index.md
+  - Privacy Policy: privacy.md
+  - Terms of Service: terms.md
 
   - Technologies:
       - Operating Systems:

@@ -63,7 +63,7 @@ This website (`https://angelus-h.github.io/`) is hosted as static documentation 
 
 If you have any questions about this Privacy Policy, your data, or the *AngelusH Art Studio* application, please contact us directly:
 
-- **Email:** `quote-cost-urgency@duck.com`
+- **Email:** `angelushstudio@duck.com`
 - **Developer / Creator Profile:** [https://github.com/angelus-h](https://github.com/angelus-h)
 - **Website:** [https://angelus-h.github.io/](https://angelus-h.github.io/)
 

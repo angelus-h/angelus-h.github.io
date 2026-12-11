@@ -40,9 +40,9 @@ All data retrieved through the Pinterest API is used exclusively to:
 - Organize artistic portfolios and improve creative presentation.
 
 ### D. Data Storage, Security & Protection
-- All API access tokens and analytical metrics are stored locally within private, encrypted development environments or protected local sessions.
-- Credentials and Pinterest data are never transmitted to unauthorized external servers, cloud databases, or third-party monitoring platforms.
-- Industry-standard encryption and local access control mechanisms are enforced to protect stored tokens from unauthorized access.
+- All API access tokens, configuration credentials, and analytical metrics are stored strictly locally on the user's local machine in a local, private SQLite database file and encrypted session storage.
+- No data is ever transmitted to, stored on, or mirrored to external cloud servers, third-party analytics vendors, or unauthorized remote databases.
+- Industry-standard file system permissions and local access controls are enforced to protect the local SQLite database from unauthorized access.
 
 ### E. Data Retention, Disconnection & Revocation
 - **User Disconnection / Revocation:** If the user disconnects the application, deletes their credentials, or revokes API access through their Pinterest Account Settings, all cached authentication tokens are purged immediately.

@@ -70,6 +70,7 @@ theme:
 # Navigation structure
 nav:
   - Home: index.md
+  - Studio & Links: links.md
   - Privacy Policy: privacy.md
   - Terms of Service: terms.md
 

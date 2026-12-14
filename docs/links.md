@@ -7,7 +7,7 @@ hide:
 ---
 
 <div style="text-align: center; padding: 2rem 0 1.5rem 0;">
-  <img src="assets/angel.jpg" alt="Angelus H" style="width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid var(--md-accent-fg-color); box-shadow: 0 4px 20px rgba(0,0,0,0.3); margin-bottom: 1rem;">
+  <img src="../assets/angel.jpg" alt="Angelus H" style="width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid var(--md-accent-fg-color); box-shadow: 0 4px 20px rgba(0,0,0,0.3); margin-bottom: 1rem;">
   <h1 style="margin: 0; font-size: 2.2rem; font-weight: 700; letter-spacing: -0.5px;">Angelus H</h1>
   <p style="font-size: 1.15rem; color: var(--md-default-fg-color--light); max-width: 650px; margin: 0.5rem auto 1.5rem auto; line-height: 1.6;">
     <em>Exploring Central Europe and the unseen spectrum — from historic gothic fortresses to ethereal 720nm infrared landscapes and botanical fine art.</em>
